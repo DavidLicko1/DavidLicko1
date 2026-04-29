@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm David
 
-<!--
-**DavidLicko1/DavidLicko1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer focused on modern UI
+🚀 Building real-world web applications
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Projects
+
+### 🔗 Hypertextuj
+
+👉 https://hypertextuj.site/
+
+Interactive learning platform for web developers.
+Focused on HTML, CSS and JavaScript with practical examples.
+
+---
+
+## 🛠 Tech Stack
+
+* HTML, CSS, JavaScript
+* PHP, SQL
+* Git, GitHub
+
+---
+
+## 📫 Contact
+
+* Email: [your@email.com](lickodavid06@gmail.com)
+
+---
