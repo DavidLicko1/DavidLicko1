@@ -27,6 +27,6 @@ Focused on HTML, CSS and JavaScript with practical examples.
 
 ## 📫 Contact
 
-* Email: [lickodavid06.com](lickodavid06@gmail.com)
+* Email: [lickodavid06@gmail.com](lickodavid06@gmail.com)
 
 ---
