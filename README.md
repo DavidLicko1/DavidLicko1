@@ -8,8 +8,9 @@
 ## 🌐 Projects
 
 ### 🔗 Hypertextuj
-
 👉 https://hypertextuj.site/
+
+![Hypertextuj](https://raw.githubusercontent.com/DavidLicko1/repo/main/main.png)
 
 Interactive learning platform for web developers.
 Focused on HTML, CSS and JavaScript with practical examples.
