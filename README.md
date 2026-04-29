@@ -10,7 +10,7 @@
 ### 🔗 Hypertextuj
 👉 https://hypertextuj.site/
 
-![Hypertextuj](https://raw.githubusercontent.com/DavidLicko1/DavidLicko1/refs/heads/main/main.png)
+![Hypertextuj](https://raw.githubusercontent.com/DavidLicko1/DavidLicko1/refs/heads/main/github_portfolio_image.png)
 
 Interactive learning platform for web developers.
 Focused on HTML, CSS and JavaScript with practical examples.
